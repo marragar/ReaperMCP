@@ -215,5 +215,3 @@ uv run mcp-reaper --help
 ```bash
 uv run pytest -v
 ```
-
-*(Si tienes ROS u otros plugins de pytest en tu `PYTHONPATH`, ejecuta `PYTHONPATH="" uv run pytest -v`.)*
