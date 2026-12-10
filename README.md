@@ -40,7 +40,7 @@ Cliente MCP (Antigravity / Claude Code / OpenCode / Cursor)
 ### 1. Clonar e instalar dependencias
 
 ```bash
-git clone <URL_DE_TU_REPO> mcpReaper
+git clone https://github.com/marragar/ReaperMCP.git mcpReaper
 cd mcpReaper
 uv sync
 ```
@@ -215,3 +215,13 @@ uv run mcp-reaper --help
 ```bash
 uv run pytest -v
 ```
+
+---
+
+## Seguridad
+
+`execute_lua` y `run_action` ejecutan código y acciones arbitrarias dentro de REAPER con los permisos de tu usuario: usa el servidor solo con agentes en los que confíes y revisa lo que piden ejecutar. El bridge lee las órdenes de una carpeta local (`/tmp/mcp_reaper_ipc` por defecto), así que no se recomienda en equipos compartidos con otros usuarios.
+
+## Licencia
+
+[MIT](LICENSE)
